@@ -1,17 +1,18 @@
 <?php
 /*
  * Plugin Name: SavPay
- * Plugin URI: https://wordpress.org/plugins/savpay/
- * Description: This plugin allows your customers to pay with Bkash, Nagad,Rocket,Upay,Tap,all mobile banking services and Bank payment like Islami Bank, Brack Bank, DBBL , City Bank,IFIC, AB Bank and support 30+ Bangladeshi Bank . also support international payment system like Binance. All Payment Solution via Software On Payment Technologies Bangladesh
- * Author: Imamhasanemon
- * Author URI: https://imamhasanemon.com/
+ * Plugin URI: https://github.com/Sav-Technologies/savpay-wordpress
+ * Description: Accept payments via Bkash, Nagad, Rocket, Upay, Tap, and 30+ Bangladeshi banks, including Islami Bank, Brac Bank, DBBL, City Bank, IFIC, AB Bank. Also supports international payment systems such as Binance. Powered by Software On Payment Technologies Bangladesh.
+ * Author: Sav Technologies
+ * Author URI: https://sav.com.bd
  * Version: 1.0.0
  * Requires at least: 5.2
  * Requires PHP: 7.2
- * License: GPL v2 or later
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: savpay
- * Language: English
  */
+
 
 // Enqueue CSS for icon size styling
 add_action('wp_enqueue_scripts', 'savpay_enqueue_styles');
@@ -291,3 +292,4 @@ add_action('rest_api_init', function () {
         'callback' => 'savpay_handle_webhook',
     ));
 });
+
